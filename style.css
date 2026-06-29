@@ -1,0 +1,490 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.Personal {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 60px;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.Log-1 button {
+    border: 1px solid;
+    border-radius: 50px;
+    color: white;
+    background-color: purple;
+    padding: 1px 8px;
+}
+
+.Log-2 button {
+    border: 1px solid;
+    border-radius: 15px;
+    color: purple;
+    background-color: white;
+    padding: 2px 20px;
+}
+
+/* HERO-SECTION */
+.Hero-section {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    background-color: rgb(87, 0, 128);
+    font-size: 30px;
+    padding: 10px 10px;
+
+}
+
+.hero-image h1 {
+    text-shadow: 4px 5px 1px rgb(14, 10, 10);
+}
+
+.Hero-Text-image {
+    display: flex;
+    gap: 150px;
+    padding: 100px 0px 0px 50px;
+
+}
+
+.Book{
+    margin-bottom: 10px;
+}
+
+.image img {
+    width: 400px;
+    height: 600px;
+}
+
+.Hero-image img {
+    width: 200px;
+    padding-top: 20;
+}
+
+.hero-image p {
+    padding: 10px 10px;
+    line-height: 30px;
+    text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2);
+}
+
+.Pictures {
+    background-color: purple;
+    height: 90px;
+}
+
+
+
+.Pictures img {
+    padding: 20px 0px 10px 280px;
+    width: 1100px;
+    /* background-color: purple; */
+
+}
+
+
+/* Built For People */
+.Built {
+    padding: 40px 0px 20px 0px;
+    text-align: center;
+}
+
+.Built h1 {
+    font-size: 50px;
+    font-weight: 700;
+    color: #490181;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+
+}
+
+.Built p {
+    font-size: 30px;
+    color: #9F15FF;
+    text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.Cards {
+    display: flex;
+    gap: 160px;
+    /* padding: 60px 60px 60px 60px; */
+    margin-left: 100px;
+}
+
+.card {
+    background-color: #490181;
+    color: white;
+    border-radius: 20px;
+    padding: 20px 15px 20px 15px;
+    box-shadow: 1px 13px 1px #FFD74C;
+
+}
+
+.card h3 {
+    font-size: 20px;
+    text-align: center;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.card p {
+    font-size: 17px;
+    padding-top: 15px;
+    text-align: center;
+
+}
+
+
+
+.ATM-card img {
+    height: 550px;
+    width: 450px;
+}
+
+.transfers {
+    display: flex;
+    padding: 60px 50px 60px 50px;
+    background-color: #F0F0FF;
+    ;
+}
+
+.paying {
+    padding: 40px 35px 40px 35px;
+}
+
+.paying h3 {
+    color: #490181;
+    font-size: 50px;
+    font-weight: 700;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.paying p {
+    color: #490181;
+    font-size: 24px;
+    text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2);
+}
+
+.paying span {
+    color: #9F15FF;
+    font-size: 24px;
+}
+
+.Rate {
+    padding: 20px 15px 20px 15px;
+    color: #8F00FF;
+    font-size: 16px;
+
+}
+
+.Woman img {
+    width: 650px;
+    border-radius: 60px;
+    padding: 30px 40px;
+}
+
+.Earn {
+    display: flex;
+    padding: 90px 80px 70px 80px;
+    background-color: #E6F2FA;
+    gap: 100px;
+}
+
+.Earn h3 {
+    color: #490181;
+    font-size: 50px;
+    font-weight: 700;
+    text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2);
+}
+
+.Earn p {
+    color: #490181;
+    font-size: 24px;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.earns img {
+    width: 600px;
+    border-radius: 20px;
+}
+
+.withdraw img {
+    padding: 70px 5px;
+}
+
+.reward {
+    padding: 0px 20px;
+}
+
+.debit {
+    display: flex;
+    padding: 70px 80px 70px 80px;
+    background-color: #F0F0FF;
+    gap: 60px;
+    font-size: 50px;
+}
+
+.debit h3 {
+    color: #490181;
+    font-size: 50px;
+    font-weight: 700;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.debit p {
+    color: #490181;
+    font-size: 24px;
+    font-weight: 400;
+    text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2);
+}
+
+.debit-card img {
+    width: 500px;
+    border-radius: 30px;
+}
+
+
+.Credit {
+    display: flex;
+    padding: 80px 80px 90px 80px;
+    background-color: #FFFFFF;
+    gap: 70px;
+}
+
+.Credit h3 {
+    color: #490181;
+    font-size: 50px;
+    font-weight: 700;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.credit img {
+    width: 70px;
+}
+
+
+.ban-1 {
+    display: flex;
+    gap: 50px;
+}
+
+
+.ban-1 img {
+    width: 600px;
+    border-radius: 20px;
+}
+
+.ban-2 img {
+    /* padding: 1px 5px; */
+}
+
+.Credit p {
+    color: #490181;
+    font-size: 24px;
+    font-weight: 400;
+    text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+.bills {
+    display: flex;
+    background-color: #F0F0FF;
+    padding: 80px 60px 90px 60px;
+    gap: 20px;
+}
+
+.bills h3 {
+    color: #490181;
+    font-size: 50px;
+    font-weight: 700;
+    text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2);
+}
+
+.bills p {
+    color: #490181;
+    font-size: 24px;
+    font-weight: 400;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.bill img {
+    width: 600px;
+    border-radius: 20px;
+}
+
+.daily img {
+    padding: 0px 20px;
+}
+
+.life {
+    display: flex;
+    background-color: #FFFFFF;
+    padding: 60px 40px;
+    gap: 30px;
+}
+
+.life h3 {
+    color: #490181;
+    font-size: 50px;
+    font-weight: 700;
+    padding: 0px 0px 50px 2px;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.life p {
+    color: #490181;
+    font-size: 24px;
+    font-weight: 400;
+    text-shadow: 5px;
+    text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2);
+}
+
+.Be img {
+    width: 600px;
+    border-radius: 20px;
+}
+
+.interest img {
+    padding: 2px 50px 100px 2px;
+}
+
+.Money {
+    /* display: flex; */
+    background-color: #F8F8FF;
+    padding: 60px 100px 60px 100px;
+}
+
+.money-div {
+    align-content: center;
+}
+
+.safe {
+    text-align: center;
+}
+
+
+.safe {
+    color: #490181;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.C {
+    margin: -80px 0 50px 200px;
+}
+
+
+.safe h3 {
+    padding: 10px 150px 70px 50px;
+    text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.Licenced {
+    display: flex;
+    gap: 40px;
+}
+
+.Licenced p {
+    color: #490181;
+    gap: 30px;
+    font-size: 24px;
+    /* text-shadow: 3px 5px 6px rgba(0, 0, 0, 0.2); */
+}
+
+.Licenced h3 {
+    color: #490181;
+    margin-top: 40px;
+    /* text-shadow: 3px 4px 6px rgba(0, 0, 0, 0.2); */
+
+}
+
+.C img {
+    padding: 15px 90px 5px 90px;
+}
+
+hr {
+    height: 200px;
+    width: 3px;
+    background-color: #490181;
+}
+
+
+.Loved {
+    background-color: #E6C5FF;
+    padding: 10px 80px 20px 80px;
+}
+
+.Loved h3 {
+    padding: 20px 80px 10px 190px;
+    font-size: 50px;
+    font-weight: 700;
+    color: #490181;
+    padding: 20px 30px 50px 300px;
+}
+
+.combo img{
+padding: 10px 10px 30px 150px;
+}
+
+.Loved p {
+    color: #490181;
+    text-shadow: 5px;
+    padding: 20px 150px 10px 300px;
+    margin-right: 30px;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+
+.App {
+    display: flex;
+}
+
+
+.The-App img {
+    width: 600px;
+    padding: 0px 0px 0px 200px;
+    /* font-size: 15px;
+    font-weight: 400; */
+}
+
+
+.gp img {
+    padding: 50px 80px 50px 250px;
+}
+
+.Discover p {
+    color: #490181;
+    text-shadow: 2px;
+    padding: 50px 80px 50px 300px;
+    font-size: 22px;
+}
+
+
+
+.Join {
+    display: flex;
+    background-color: #7C60CA;
+}
+
+
+.JP h3 {
+    color: white;
+    font-size: 24px;
+    font-weight: 400;
+    padding: 5px 8px 10px 50px;
+}
+
+.JP img {
+    padding: 10px 10px 10px 600px;
+}
+
+.Join h3 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #490181;
+}
